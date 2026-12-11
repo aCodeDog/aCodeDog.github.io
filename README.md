@@ -8,10 +8,10 @@ My personal academic homepage built with Jekyll, based on the [AcadHomepage](htt
 
 <!-- GITHUB-STATS:START -->
 <p>
-  <img alt="Tracked stars: 2,744" src="https://img.shields.io/badge/Tracked%20Stars-2%2C744-e86454?style=for-the-badge&labelColor=10233f" />
-  <img alt="Tracked forks: 229" src="https://img.shields.io/badge/Forks-229-1f9a8a?style=for-the-badge&labelColor=10233f" />
+  <img alt="Tracked stars: 2,746" src="https://img.shields.io/badge/Tracked%20Stars-2%2C746-e86454?style=for-the-badge&labelColor=10233f" />
+  <img alt="Tracked forks: 230" src="https://img.shields.io/badge/Forks-230-1f9a8a?style=for-the-badge&labelColor=10233f" />
   <img alt="Tracked repositories: 6" src="https://img.shields.io/badge/Repos-6-315f8f?style=for-the-badge&labelColor=10233f" />
-  <img alt="Updated 2026-12-09 UTC" src="https://img.shields.io/badge/Updated-2026--12--09%20UTC-c9932f?style=for-the-badge&labelColor=10233f" />
+  <img alt="Updated 2026-12-11 UTC" src="https://img.shields.io/badge/Updated-2026--12--11%20UTC-c9932f?style=for-the-badge&labelColor=10233f" />
 </p>
 
 <p>
